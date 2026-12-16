@@ -1,16 +1,50 @@
-## Hi there 👋
+<h1 align="center">Olá! Eu sou Edilson Torres 👋</h1>
 
-<!--
-**edilsontsmx/edilsontsmx** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h3 align="center">
+  Desenvolvedor de Software
+</h3>
 
-Here are some ideas to get you started:
+<p align="center">
+  Desenvolvendo soluções, explorando tecnologias
+  e transformando ideias em código.
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🚀 Sobre mim
+
+- 💻 Desenvolvedor com foco em aplicações web.
+- 🐍 Trabalho com Python e Django.
+- 🌐 Desenvolvimento frontend com JavaScript e TypeScript.
+- ⚡ Experiência com Astro e Ionic.
+- 🔧 Interesse em arquitetura, integrações e automação.
+
+### 🛠️ Tecnologias e ferramentas
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,django,js,ts,astro,react,html,css,tailwind,git,github,linux" />
+</p>
+
+### 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=edilsontsmx&show_icons=true&theme=tokyonight&hide_border=true" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=edilsontsmx&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
+
+### 📫 Contato
+
+<p align="left">
+  <a href="https://www.linkedin.com/">
+    LinkedIn
+  </a>
+</p>
+
+---
+
+<p align="center">
+  Obrigado pela visita! 🚀
+</p>
